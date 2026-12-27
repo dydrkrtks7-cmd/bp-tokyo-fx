@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>환율 검색어 조사 | 검색 질문과 페이지 실적 비교</title>
-  <meta name="description" content="Google Trends 관심도와 Search Console 클릭을 나누어 기록하고, 환율 관련 검색 질문을 기존 글로 보강할지 별도로 쓸지 판단하는 예시입니다.">
+  <title>환율 검색어 조사 기록: 질문·관심도·방문 페이지 구분</title>
+  <meta name="description" content="환율 검색어를 매매 신호와 혼동하지 않도록 검색 질문, Trends 조건, Search Console 실적과 방문 페이지를 따로 기록하는 방법입니다.">
   <link rel="canonical" href="https://fx-torihiki.space/posts/field_note-002-n2zqtk.html">
   <style>
     table { border-collapse: collapse; max-width: 100%; }
@@ -18,8 +18,8 @@ div[data-post-index-navigation="true"] a { display:inline-flex !important; visib
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
 :where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
-</style>  <meta property="og:title" content="환율 검색어 조사 | 검색 질문과 페이지 실적 비교">
-  <meta property="og:description" content="Google Trends 관심도와 Search Console 클릭을 나누어 기록하고, 환율 관련 검색 질문을 기존 글로 보강할지 별도로 쓸지 판단하는 예시입니다.">
+</style>  <meta property="og:title" content="환율 검색어 조사 기록: 질문·관심도·방문 페이지 구분">
+  <meta property="og:description" content="환율 검색어를 매매 신호와 혼동하지 않도록 검색 질문, Trends 조건, Search Console 실적과 방문 페이지를 따로 기록하는 방법입니다.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://fx-torihiki.space/assets/interior__about__tokyo-fx__1024x1024__39b3a8d09bfdda3f.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -28,32 +28,32 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
   <header><nav aria-label="사이트 메뉴"><a href="/">TOKYO FX ARBITRAGE</a></nav></header>
   <main>
     <article>
-      <h1>환율 검색어가 가리키는 질문을 구별하는 법</h1>
-      <p>‘원달러 환율 시간대’를 검색한 사람과 ‘환율 우대 계산’을 검색한 사람은 각각 확인하려는 정보가 다릅니다. 어떤 질문이 기존 글에서 충분히 답을 얻는지 살펴보고, 새 글을 쓰기 전에 검색어와 방문 페이지를 함께 비교하세요.</p>
+      <h1>환율 검색어 조사 기록: 질문·관심도·방문 페이지 구분</h1>
+      <p>‘원달러 환율 시간대’와 ‘환율 우대 계산’은 서로 다른 질문일 수 있습니다. 검색어를 투자 신호로 해석하지 말고, 같은 기간·지역으로 맞춘 관심도와 Search Console에서 실제 노출된 페이지를 별도 칸에 기록한 뒤 기존 글을 보강할지 판단하세요.</p>
 
-      <h2>두 도구에서 같은 범위를 비교합니다</h2>
-      <p>Google Trends에서 검색어를 한 화면에 놓고 기간, 지역, 검색 유형을 같은 조건으로 설정합니다. 표시되는 상대 관심도는 선택한 범위에서 정규화된 값입니다. 낮은 검색량은 0으로 표시될 수 있습니다. <a href="https://support.google.com/trends/answer/4365533">Google Trends 데이터 안내</a></p>
-      <p>Search Console 실적 보고서에서는 같은 기간과 국가로 맞춘 뒤 웹 검색에서 각 검색어가 어떤 페이지에 노출됐는지 봅니다. Trends 관심도와 내 페이지의 노출·클릭을 서로 다른 칸에 기록하면 시장에서의 관심과 내 사이트에서의 관측을 구별할 수 있습니다. <a href="https://support.google.com/webmasters/answer/7576553">Search Console 실적 보고서</a></p>
+      <h2>질문을 먼저 분류하고 범위를 고정합니다</h2>
+      <p>먼저 검색어를 사용자가 묻는 문장으로 바꿉니다. 예를 들어 ‘원달러 환율 시간대’는 환율 정보가 언제 갱신되는지 묻는 뜻일 수 있고, ‘환율 우대 계산’은 적용 조건과 계산 항목을 확인하려는 말입니다. Google Trends에서는 비교 검색어, 기간, 지역, 검색 유형을 같게 설정하고, 화면에 표시되는 상대 관심도를 절대 검색량으로 옮겨 적지 않습니다. <a href="https://support.google.com/trends/answer/4365533">Google Trends 데이터 안내</a></p>
+      <p>Search Console 실적 보고서에서도 비교 기간과 검색 유형을 맞춘 뒤 검색어별 노출·클릭과 노출된 페이지 주소를 확인합니다. Trends 관심도는 검색 범위 안의 상대 지표이고, GSC 수치는 해당 사이트에서 관측된 실적입니다. 이 둘을 합산하거나 시장 수요·거래 방향으로 해석하지 않습니다. <a href="https://support.google.com/webmasters/answer/7576553">Search Console 실적 보고서</a></p>
 
-      <h2>기존 글 보강과 별도 글의 판단 예시</h2>
-      <p>다음은 조사 시작점입니다. 측정한 값을 넣기 전에는 노출이나 클릭의 많고 적음을 판단하지 않습니다.</p>
-      <div class="table-wrap" role="region" aria-label="검색 질문 기록표" tabindex="0">
+      <h2>‘시간대’를 찾는 사람이 실제로 보려는 정보</h2>
+      <p>‘환율 시간대’만으로는 고시 시각을 찾는지, 밤에도 환전할 수 있는지 알기 어렵습니다. 검색어에 함께 나온 단어를 보고 확인할 자료를 고릅니다.</p>
+      <div class="table-wrap" role="region" aria-label="검색어와 확인할 자료" tabindex="0">
         <table>
-          <caption>검색어별 조사 기록표</caption>
-          <thead><tr><th scope="col">검색 질문</th><th scope="col">Trends 관심도</th><th scope="col">GSC 노출</th><th scope="col">GSC 클릭</th><th scope="col">원고 판단</th></tr></thead>
+          <caption>질문에 따라 달라지는 확인 순서</caption>
+          <thead><tr><th scope="col">검색어 예시</th><th scope="col">확인할 내용</th><th scope="col">글에 남길 근거</th></tr></thead>
           <tbody>
-            <tr><th scope="row">원달러 환율 시간대 · 달러 환율은 언제 갱신되나</th><td>조회 전</td><td>조회 전</td><td>조회 전</td><td>두 질문의 검색 결과가 갱신 시간 안내를 가리키면 한 글에서 고시 시각과 확인 출처를 설명합니다.</td></tr>
-            <tr><th scope="row">환율 우대 계산</th><td>조회 전</td><td>조회 전</td><td>조회 전</td><td>최종 결제액을 계산하는 질문입니다. 공개 요율표와 계산 조건을 확보하면 별도 예제로 답합니다.</td></tr>
-            <tr><th scope="row">특정 앱의 심야 환율</th><td>자료 부족 예시</td><td>자료 부족 예시</td><td>자료 부족 예시</td><td>조회 결과가 충분히 잡히지 않고 해당 앱의 공개 안내도 없다면 전용 글의 판단을 보류합니다.</td></tr>
+            <tr><th scope="row">원달러 환율 고시 시간</th><td>화면에 뜬 숫자는 언제 기준인가?</td><td>조회한 기관과 고시 날짜·시각, 회차가 있다면 회차까지</td></tr>
+            <tr><th scope="row">앱 심야 환전 시간</th><td>밤에 할 수 있는 일이 조회인지, 신청인지, 수령인지 구별한다.</td><td>해당 앱의 업무별 이용 안내와 휴일·점검 시간 예외</td></tr>
+            <tr><th scope="row">환율 우대 계산</th><td>우대율을 어느 금액에 적용하는가?</td><td>해당 상품의 적용 기준과 통화, 거래 방식, 우대 제외 조건</td></tr>
           </tbody>
         </table>
       </div>
-      <p>내보낸 표에는 비교 기간, 국가, 실제 노출된 페이지 주소도 함께 기록하세요. 같은 질문에서 이미 노출되는 글이 있다면 그 페이지가 답을 완성하도록 보강합니다. 검색 관심도는 독자의 질문을 고르는 자료로 사용합니다.</p>
+      <h2>관심도가 올라도 내 글의 클릭 수가 같다면</h2><p>설명을 위한 가상의 예입니다. 한국 웹 검색에서 같은 두 주를 한 그래프로 비교했더니 관심도가 40에서 60으로 올랐다고 합시다. 같은 기간 한 글의 노출은 100회에서 150회로 늘었지만 클릭은 두 주 모두 6회였습니다. 클릭률은 6%에서 4%로 내려갑니다.</p><p>먼저 그 페이지의 검색어를 펼쳐 보세요. 고시 시각을 설명한 글에 ‘심야 환전’ 노출이 늘었다면, 독자가 신청 가능 시간을 찾고 있는지 살펴봅니다. 두 지표가 함께 움직인다는 이유만으로 관심도 변화가 클릭률을 떨어뜨렸다고 볼 수는 없습니다.</p><p>기록에는 확인일, 비교 기간, 지역 또는 국가, 검색 유형, 정확한 검색어, GSC에 표시된 페이지 주소를 함께 남깁니다. 같은 질문에 기존 페이지가 노출되면 그 페이지가 답을 완성하도록 보강할 후보입니다. 질문이 실제로 다르고 공개 근거를 확보했을 때만 별도 글을 검토하세요. 검색 관심도를 환율 예측이나 수익 가능성으로 해석하지 않습니다.</p>
     </article>
       <nav class="post-pager" aria-label="글 이동">
-      <a class="post-pager__prev" href="field_note-001-sfp8ut.html">← 틈새 트래픽 마이크로 차익 거래를 위한 자동화 서버 구축 안내</a>
+      <a class="post-pager__prev" href="../post3.html">← SEO 포트폴리오 다각화: 키워드 리스크 분산 전략</a>
       <a class="post-pager__index" href="../posts.html">글 목록</a>
-      <a class="post-pager__next" href="field_note-003-1yhm9fe.html">구글 틈새 키워드와 외환 거래를 결합한 트래픽 차익 투자 전략 →</a>
+      <a class="post-pager__next" href="../post1.html">키워드 차익 거래 발굴: KD 낮고 볼륨 높은 황금 키워드 →</a>
     </nav>
     </main>
 </body>
